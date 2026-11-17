@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-13",
+  "accueil": "18h00",
+  "debut": "18h30",
+  "fin": "21h30",
+  "lieu": "Collectif Actions Solidaires, 21 Rue Sardinerie, La Rochelle",
+  "titre": "Les vipères ne tombent pas du ciel",
+  "auteur": "Éric Aeschimann",
+  "couverture": "Les viperes ne tombent pas du ciel.jpg",
+  "resume_court": "Pourquoi l'écologie est-elle rejetée par une partie des classes populaires ? Éric Aeschimann y voit d'abord une réaction aux inégalités grandissantes, et appelle à s'attaquer aux grands systèmes polluants et injustes plutôt qu'aux comportements individuels.",
+  "resume_long": "En 1976, une rumeur court la campagne française : les écologistes lâcheraient des vipères par avion. Une fausse nouvelle, révélatrice d'une hostilité naissante envers ceux qui prétendent apprendre à « respecter la nature ». Sans rien renier de l'écologie, Éric Aeschimann cherche à comprendre et à désamorcer le rejet dont elle est l'objet dans une partie des classes populaires : il y voit d'abord une réaction aux inégalités grandissantes. Plutôt que de stigmatiser les comportements individuels, l'écologie devrait s'attaquer aux grands systèmes polluants et injustes qui assoient la domination des plus riches.",
+  "relance_accroche": "Vendredi, rejoins-nous pour arpenter un super livre sur l'écologie et les classes populaires.",
+  "contact": {"prenom": "Coralie", "tel": "06 50 68 61 89"},
+  "listes": {
+    "inscrits": 18,
+    "diffusion": [2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16, 17]
+  },
+  "campagnes": {
+    "relance": {
+      "subject": "Vendredi, viens arpenter un livre sur l'écologie et les classes populaires !",
+      "previewText": "Il reste des places — vendredi 13 novembre, 18h30, à La Rochelle."
+    }
+  },
+  "brevo": {
+    "campagnes": {
+      "invitation": {"id": 21, "statut": "sent"},
+      "relance": {"id": 22, "statut": "sent"}
+    }
+  }
+}
