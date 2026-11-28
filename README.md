@@ -49,3 +49,5 @@ Sur Vercel, elle est dans la variable d'environnement `BREVO_API_KEY` du projet.
 - Les fonctions Vercel doivent **attendre** chaque appel à Brevo avant de répondre : sinon l'appel ne part jamais.
 - Brevo refuse deux contacts avec le même numéro (`SMS`) : `api/register.js` se rabat alors sur l'attribut `TELEPHONE`.
 - Hotmail/Outlook classent parfois nos mails en spam, malgré DKIM et DMARC en place.
+- Brevo refuse de créer une campagne vers une liste vide : le brouillon `rappel` n'est créé qu'une fois
+  qu'il y a au moins un·e inscrit·e. Relancer `brouillons … rappel --appliquer` après les premières inscriptions.

@@ -149,9 +149,16 @@ def cmd_brouillons(a):
                 exiger(*api("PUT", f"/smtp/templates/{TEMPLATE_CONFIRMATION}", {"htmlContent": htmls[nom]}),
                        "mettre à jour la confirmation")
             continue
-        if nom == "rappel" and not s["listes"].get("inscrits"):
-            print("• rappel : ignoré, pas encore de liste d'inscrit·es (commande liste)")
-            continue
+        if nom == "rappel":
+            inscrits = s["listes"].get("inscrits")
+            if not inscrits:
+                print("• rappel : ignoré, pas encore de liste d'inscrit·es (commande liste)")
+                continue
+            liste = exiger(*api("GET", f"/contacts/lists/{inscrits}"), "lire la liste des inscrit·es")
+            if not liste.get("uniqueSubscribers", liste.get("totalSubscribers")):
+                print(f"• rappel : ignoré, la liste n°{inscrits} est encore vide "
+                      "(Brevo refuse une campagne sans destinataire) — relancer quand il y aura des inscrit·es")
+                continue
         e = etat(s, nom)
         payload = p[nom]
         dest = payload["recipients"]
@@ -176,9 +183,8 @@ def cmd_brouillons(a):
         if a.appliquer:
             e.update(statut="draft", empreinte=empreinte(payload))
             e.pop("teste", None)
-    if a.appliquer:
-        sauver(s)
-    else:
+            sauver(s)  # à chaque campagne : un échec plus loin ne fait pas perdre les numéros créés
+    if not a.appliquer:
         print(f"(simulation — HTML écrit dans emails/{s['date']}/ ; ajouter --appliquer pour Brevo)")
 
 

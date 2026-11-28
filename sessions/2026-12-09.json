@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "accueil": "18h00",
+  "debut": "18h30",
+  "fin": "21h30",
+  "lieu": "Collectif Actions Solidaires, 21 Rue Sardinerie, La Rochelle",
+  "titre": "Décoloniser le droit",
+  "auteur": "Marine Calmet",
+  "couverture": "Decoloniser le droit.jpg",
+  "resume_court": "Le droit a soutenu le colonialisme ; il soutient aujourd'hui l'extractivisme et la destruction du monde. Engagée aux côtés des peuples autochtones de Guyane et pour les droits de la nature, la juriste Marine Calmet nous invite à questionner les fondements du droit occidental moderne, pour poser ceux d'une société véritablement écologique.",
+  "resume_long": "« Ce n'est pas avec un droit hors-sol qu'on peut résoudre des problèmes qui viennent du sol. » Le droit est un objet éminemment politique. C'est lui qui a soutenu le colonialisme, et qui aujourd'hui soutient l'extractivisme et la destruction du monde. Mais ce pourrait être lui, demain, qui nous conduit vers les fondements d'une société véritablement écologique. De son combat aux côtés des autochtones contre Montagne d'Or, immense projet minier en Guyane, à ses engagements pour la reconnaissance des droits de la nature, Marine Calmet nous invite à questionner les fondements mêmes du droit occidental moderne.",
+  "relance_accroche": "Mercredi, rejoins-nous pour arpenter un petit livre percutant sur le droit, la colonisation et l'écologie.",
+  "contact": {
+    "prenom": "Coralie",
+    "tel": "06 50 68 61 89"
+  },
+  "listes": {
+    "diffusion": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18
+    ],
+    "inscrits": 19
+  },
+  "campagnes": {
+    "relance": {
+      "subject": "Mercredi, viens arpenter un livre pour décoloniser le droit !",
+      "previewText": "Il reste des places — mercredi 9 décembre, 18h30, à La Rochelle."
+    }
+  },
+  "brevo": {
+    "campagnes": {
+      "invitation": {
+        "id": 23,
+        "statut": "draft",
+        "empreinte": "fb767c2c1b1d7e4c"
+      },
+      "relance": {
+        "id": 24,
+        "statut": "draft",
+        "empreinte": "eb18c476cf72a4c4"
+      }
+    }
+  }
+}
