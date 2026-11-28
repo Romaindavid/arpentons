@@ -44,7 +44,12 @@
       "invitation": {
         "id": 23,
         "statut": "draft",
-        "empreinte": "fb767c2c1b1d7e4c"
+        "empreinte": "fb767c2c1b1d7e4c",
+        "teste": {
+          "empreinte": "fb767c2c1b1d7e4c",
+          "a": "romaindavidcollin@gmail.com",
+          "le": "2026-11-28T13:14"
+        }
       },
       "relance": {
         "id": 24,
