@@ -43,7 +43,7 @@
     "campagnes": {
       "invitation": {
         "id": 23,
-        "statut": "draft",
+        "statut": "envoyée",
         "empreinte": "fb767c2c1b1d7e4c",
         "teste": {
           "empreinte": "fb767c2c1b1d7e4c",
