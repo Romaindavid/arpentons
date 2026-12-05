@@ -54,7 +54,12 @@
       "relance": {
         "id": 24,
         "statut": "draft",
-        "empreinte": "eb18c476cf72a4c4"
+        "empreinte": "eb18c476cf72a4c4",
+        "teste": {
+          "empreinte": "eb18c476cf72a4c4",
+          "a": "romaindavidcollin@gmail.com",
+          "le": "2026-12-05T08:34"
+        }
       }
     }
   }
